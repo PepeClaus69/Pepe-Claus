@@ -5,7 +5,7 @@
   <p><strong>The holiday spirit. The frog. The on-chain culture.</strong></p>
   <p><em>An independently created cryptocurrency / meme-coin project with a Santa-meets-Pepe cyberpunk identity.</em></p>
   <p><a href="#about-pepeclaus">About</a> · <a href="#official-token-information">Token information</a> · <a href="#verify-before-you-trade">Verification</a> · <a href="#roadmap">Roadmap</a> · <a href="#community-and-official-links">Community</a></p>
-  <img src="assets/pepeclaus-hero.png" alt="PepeClause brand artwork showing Santa Claus at a neon-green trading terminal with the Pepe frog mascot" width="100%" />
+  <img src="assets/pepeclaus-hero.svg" alt="Original PepeClause neon cyber-holiday vector brand banner" width="100%" />
   <p><strong>OFFICIAL PROJECT REPOSITORY</strong></p>
   <p><img alt="Documentation status" src="https://img.shields.io/badge/status-documentation%20in%20progress-39ff88?style=flat-square" /></p>
 </div>
