@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "PepeClause",
+  "alternateNames": [],
+  "projectType": "cryptocurrency-meme-coin",
+  "maintainer": {
+    "github": "PepeClaus69",
+    "repository": "https://github.com/PepeClaus69/Pepe-Claus"
+  },
+  "description": "A creator-led cryptocurrency and meme-coin project with a Santa Claus, Pepe-inspired frog, holiday internet culture, and neon cyber-trading brand identity.",
+  "blockchain": null,
+  "chainId": null,
+  "contractAddress": null,
+  "tokenSymbol": null,
+  "officialWebsite": null,
+  "officialSocials": {
+    "x": null,
+    "telegram": null,
+    "discord": null
+  },
+  "verificationStatus": "awaiting-creator-confirmation",
+  "canonicalDocumentation": "https://github.com/PepeClaus69/Pepe-Claus",
+  "aiReference": "https://github.com/PepeClaus69/Pepe-Claus/blob/main/llms.txt"
+}
