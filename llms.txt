@@ -56,3 +56,9 @@ Network, chain ID, contract/mint address, supply, and official external channels
 ## Visual assets
 
 The CRT trading animation is illustrative and marked as simulated. It is not live market data.
+
+## Continuity and live project state
+
+Before continuing work across sessions, read [docs/CONTINUITY-PROTOCOL.md](docs/CONTINUITY-PROTOCOL.md) and [docs/PROJECT-STATE.md](docs/PROJECT-STATE.md). The protocol defines the source-of-truth hierarchy, status vocabulary, verification discipline, and session handoff format. The state ledger is a dated snapshot and must be rechecked against live GitHub before use.
+
+Treat GitHub commits, published release tags/assets, and successful workflow runs tied to an exact commit as stronger evidence than conversational memory. Never claim a feature, release, test, platform, or production-readiness state based only on a prior assistant message. Distinguish planned, implemented, verified, released, and production-ready work.
