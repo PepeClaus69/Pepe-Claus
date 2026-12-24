@@ -1,6 +1,6 @@
 # PepeClaus Project State Ledger
 
-**Snapshot date:** 2026-12-24 UTC (updated after continuity audit)  
+**Snapshot date:** 2026-12-24 UTC (continuity audit and documentation corrections)  
 **Canonical umbrella repository:** https://github.com/PepeClaus69/Pepe-Claus  
 **Continuity standard:** [CONTINUITY-PROTOCOL.md](CONTINUITY-PROTOCOL.md)
 
@@ -44,6 +44,7 @@ The umbrella repository itself is the public front door, not one of the 12 techn
 - Recent historical documentation-quality workflow runs included failures (run IDs `51296355902`, `51295805508`); an earlier run `51295121231` passed. The inspected failure was caused by a stale identity-safeguard grep (`Canonical identity rule`) in the workflow.
 - The current default-branch tree inspected during this audit did not contain `.github/workflows/docs.yml`; therefore those failures belong to an older workflow revision and there is no current docs workflow to rerun. A maintained documentation CI workflow remains a follow-up item if desired.
 - No GitHub Releases were present in the checked release list.
+- Added `docs/CONTINUITY-PROTOCOL.md` (commit `3dd3abb45547`) and `docs/PROJECT-STATE.md` (initial commit `d61c41e25f1a`, updated in `332c26879171`). Added discoverability links in README and continuity instructions to `llms.txt` (commit `33799325c816`).
 
 ### Release 01: CLAUS-0
 
@@ -51,7 +52,7 @@ The umbrella repository itself is the public front door, not one of the 12 techn
 - Latest observed commit prefix: `2468e3b3ec`.
 - GitHub Releases API confirms **v0.1.1** published 2026-12-23 with wheel and source distribution; v0.1.0 also exists.
 - Recent tests workflow runs completed successfully, including run `51418348879` on the latest observed commit.
-- Corrected during this audit: README now states v0.1.1 is published and links directly to its release assets.
+- Corrected during this audit: README now states v0.1.1 is published and links directly to its release assets. Documentation commits `8edc847877cd` and `5d76a628a677` triggered fresh CI runs `51639497968` and `51639521936`; Linux jobs observed so far passed, Windows/Python 3.12 remained in progress at the last check.
 - README documents Python 3.10–3.13 on Ubuntu and Python 3.12 on Windows; macOS is not in the stated verification matrix.
 
 ### Release 02: OPEN-SWARM
@@ -62,7 +63,7 @@ The umbrella repository itself is the public front door, not one of the 12 techn
 - Latest observed CI run `51509521759` completed successfully.
 - README documents Python 3.10–3.13 on Ubuntu and includes signed peer federation, worker leases, durable callback outbox, Docker/Compose, and integration tests.
 - Important limits are explicitly documented: no autonomous multi-hop routing, consensus, exactly-once execution, worker cryptographic identity, key rotation/revocation, or independent security audit.
-- Corrected during this audit: README now identifies v0.1.0 as the published initial release.
+- Corrected during this audit: README now identifies v0.1.0 as the published initial release. Documentation commit `0f4347da283a` triggered CI run `51639532735`; package build completed successfully while the test matrix and container smoke job were still running at the last check.
 
 ### Release 03: MODEL-LAB
 
@@ -95,10 +96,11 @@ The umbrella repository itself is the public front door, not one of the 12 techn
 
 ## Next actions
 
-1. Decide ADVERSARY-ATLAS scope: extend it into the roadmap's tool/framework registry, or formally revise the umbrella roadmap and machine-readable project metadata to include the IOC/evidence registry.
-2. Add a maintained umbrella documentation CI workflow if automated identity/documentation checks are still required.
-3. Add a small cross-repository status check or release manifest so release numbers, tags, and project purposes cannot silently drift.
-4. Re-run this audit before any public claim that the full ecosystem or any release is production-ready.
+1. Finish checking the in-progress CLAUS-0 and OPEN-SWARM CI runs after the README-only corrections; update this ledger with final conclusions.
+2. Decide ADVERSARY-ATLAS scope: extend it into the roadmap's tool/framework registry, or formally revise the umbrella roadmap and machine-readable project metadata to include the IOC/evidence registry.
+3. Add a maintained umbrella documentation CI workflow if automated identity/documentation checks are still required.
+4. Add a small cross-repository status check or release manifest so release numbers, tags, and project purposes cannot silently drift.
+5. Re-run this audit before any public claim that the full ecosystem or any release is production-ready.
 
 ## Evidence policy
 
