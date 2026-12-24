@@ -82,7 +82,10 @@ The umbrella repository itself is the public front door, not one of the 12 techn
 - CI uses `ubuntu-latest` with Python 3.10, 3.11, and 3.12; lint and pytest pass.
 - Current files include a Python package, CLI, indicator normalization, evidence/indicator models, JSONL store, completeness scoring, tests, CI, architecture/security docs, and MIT license.
 - No GitHub Release was present in the checked release list.
-- **Scope mismatch:** roadmap purpose is a security-tool/framework registry; current code is an IOC registry for IPs, domains, URLs, SHA-256 hashes, and emails with evidence records. Do not mark release-ready until the project owner approves a scope alignment or the planned registry functionality is implemented.
+- **Scope alignment completed:** the repository now implements both the roadmap-aligned security-tool/framework catalog (capabilities, declared license, provenance, risks, defensive uses, confidence) and the original IOC/evidence registry. Catalog export/import uses schema version 1 with a published JSON Schema and duplicate-name protections.
+- Latest verified commit: `27d01f72303b`.
+- CI run `51664313063` completed successfully on Ubuntu/Python 3.10, 3.11, and 3.12. Every matrix job passed lint, tests, distribution build, wheel installation, and CLI smoke checks.
+- Tagged release workflow is configured to publish wheel, source distribution, and SHA-256 checksums when a `v*` tag is pushed. No GitHub Release has been published yet; creating the tag/release remains the publication step.
 - No live threat feed, network scanner, attribution engine, malware verdict, or automated response is shipped.
 
 ## Discrepancies found during continuity audit
