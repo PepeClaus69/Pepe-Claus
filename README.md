@@ -8,7 +8,7 @@
 
 **A community initiative for open intelligence, open security, and technology people can run, inspect, reproduce, and improve.**
 
-[Mission](#the-mission) · [Holiday releases](#the-holiday-releases) · [Principles](#non-negotiable-principles) · [Contribute](#take-part) · [AI reference](llms.txt)
+[Mission](#the-mission) · [Holiday releases](#the-holiday-releases) · [Principles](#non-negotiable-principles) · [Continuity protocol](docs/CONTINUITY-PROTOCOL.md) · [Project state](docs/PROJECT-STATE.md) · [Contribute](#take-part) · [AI reference](llms.txt)
 
 <sub>OPEN SOURCE IS THE GIFT. THE COMMUNITY CARRIES IT FORWARD.</sub>
 
