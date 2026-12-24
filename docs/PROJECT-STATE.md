@@ -1,6 +1,6 @@
 # PepeClaus Project State Ledger
 
-**Snapshot date:** 2026-12-24 UTC  
+**Snapshot date:** 2026-12-24 UTC (updated after continuity audit)  
 **Canonical umbrella repository:** https://github.com/PepeClaus69/Pepe-Claus  
 **Continuity standard:** [CONTINUITY-PROTOCOL.md](CONTINUITY-PROTOCOL.md)
 
@@ -41,9 +41,9 @@ The umbrella repository itself is the public front door, not one of the 12 techn
 - URL: https://github.com/PepeClaus69/Pepe-Claus
 - Default branch: `main`
 - Latest observed commit prefix: `f81b1f41d1` — "Add holiday release program and CLAUS-0 acceptance criteria".
-- Recent documentation-quality workflow runs included failures (run IDs `51296355902`, `51295805508`); an earlier run `51295121231` passed.
+- Recent historical documentation-quality workflow runs included failures (run IDs `51296355902`, `51295805508`); an earlier run `51295121231` passed. The inspected failure was caused by a stale identity-safeguard grep (`Canonical identity rule`) in the workflow.
+- The current default-branch tree inspected during this audit did not contain `.github/workflows/docs.yml`; therefore those failures belong to an older workflow revision and there is no current docs workflow to rerun. A maintained documentation CI workflow remains a follow-up item if desired.
 - No GitHub Releases were present in the checked release list.
-- Follow-up: inspect failure logs, repair workflow/docs, and trigger a clean successful run on the current default branch.
 
 ### Release 01: CLAUS-0
 
@@ -51,7 +51,7 @@ The umbrella repository itself is the public front door, not one of the 12 techn
 - Latest observed commit prefix: `2468e3b3ec`.
 - GitHub Releases API confirms **v0.1.1** published 2026-12-23 with wheel and source distribution; v0.1.0 also exists.
 - Recent tests workflow runs completed successfully, including run `51418348879` on the latest observed commit.
-- README text observed during the audit still said GitHub Release publication was pending. This is stale and must be corrected to match the published v0.1.1 release.
+- Corrected during this audit: README now states v0.1.1 is published and links directly to its release assets.
 - README documents Python 3.10–3.13 on Ubuntu and Python 3.12 on Windows; macOS is not in the stated verification matrix.
 
 ### Release 02: OPEN-SWARM
@@ -62,7 +62,7 @@ The umbrella repository itself is the public front door, not one of the 12 techn
 - Latest observed CI run `51509521759` completed successfully.
 - README documents Python 3.10–3.13 on Ubuntu and includes signed peer federation, worker leases, durable callback outbox, Docker/Compose, and integration tests.
 - Important limits are explicitly documented: no autonomous multi-hop routing, consensus, exactly-once execution, worker cryptographic identity, key rotation/revocation, or independent security audit.
-- README still labels v0.1.0 a "first-release candidate" despite the published release. Correct this stale status.
+- Corrected during this audit: README now identifies v0.1.0 as the published initial release.
 
 ### Release 03: MODEL-LAB
 
@@ -95,11 +95,10 @@ The umbrella repository itself is the public front door, not one of the 12 techn
 
 ## Next actions
 
-1. Fix CLAUS-0 and OPEN-SWARM README release-status statements and artifact links.
-2. Inspect and repair the umbrella documentation-quality workflow; obtain a clean green run.
-3. Decide ADVERSARY-ATLAS scope: extend it into the roadmap's tool/framework registry, or formally revise the umbrella roadmap and machine-readable project metadata to include the IOC/evidence registry.
-4. Add a small cross-repository status check or release manifest so release numbers, tags, and project purposes cannot silently drift.
-5. Re-run this audit before any public claim that the full ecosystem or any release is production-ready.
+1. Decide ADVERSARY-ATLAS scope: extend it into the roadmap's tool/framework registry, or formally revise the umbrella roadmap and machine-readable project metadata to include the IOC/evidence registry.
+2. Add a maintained umbrella documentation CI workflow if automated identity/documentation checks are still required.
+3. Add a small cross-repository status check or release manifest so release numbers, tags, and project purposes cannot silently drift.
+4. Re-run this audit before any public claim that the full ecosystem or any release is production-ready.
 
 ## Evidence policy
 
