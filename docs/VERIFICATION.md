@@ -1,31 +1,24 @@
-# Token identity and verification
+# Software verification standard
 
 ## Purpose
 
-This document defines how the official PepeClause token identity is established and how conflicting or lookalike assets are handled.
+This document defines how technical claims about the PepeClaus open-source initiative are verified.
 
-## Current status
+## Required evidence
 
-The canonical blockchain network and full contract / mint address have not yet been confirmed by the project creator in this repository. Until then, this repository intentionally does not designate any third-party token listing as the official asset.
+Before describing a capability or release as verified, record:
 
-## Required confirmation
-
-Before publishing token details, the project maintainer must confirm:
-
-- Blockchain network.
-- Complete contract or mint address.
-- Token name and ticker as displayed by the chain.
-- An authoritative explorer URL.
-- Any official website and social channels to be linked.
-
-The contract address must be copied in full and checked against the explorer. Similar names, symbols, logos, descriptions, and search results are not sufficient evidence.
+- The repository and exact commit SHA.
+- The supported operating systems and runtime versions actually tested.
+- The exact automated test, lint, packaging, and integration checks completed.
+- The workflow run URL and conclusion where CI is used.
+- Release tag, published assets, and checksums where applicable.
+- Known limitations, unsupported environments, and unverified claims.
 
 ## Publication standard
 
-When verified, the README should include the full address, chain, and direct explorer link. Additional facts—such as supply, decimals, mint authority, freeze authority, metadata mutability, liquidity, holder concentration, and audit status—must be attributed to reliable sources and dated where values can change.
+A successful workflow proves only that its configured checks passed against the recorded commit. It does not establish production readiness, a security audit, or compatibility with untested platforms. Distinguish planned, implemented, verified, released, and production-ready status in all public documentation.
 
-A security scanner's result is not an audit and should not be described as one. A token's technical configuration is not a guarantee of safety or value.
+## Reporting discrepancies
 
-## Reporting a suspected impersonator
-
-Open a GitHub issue with the public URL or explorer record and explain the discrepancy. Do not post private keys, seed phrases, personal information, or wallet credentials.
+Open a GitHub issue with the affected repository path, exact commit or release, and reproducible evidence. Do not include secrets, credentials, private keys, or personal data.
