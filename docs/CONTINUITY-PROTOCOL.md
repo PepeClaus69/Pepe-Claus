@@ -96,7 +96,7 @@ Never invent repository numbers, commits, tests, assets, releases, or completed 
 - The umbrella roadmap is not a substitute for a technical repository's shipped-feature list.
 - Cross-repository integrations must use documented, versioned interfaces and explicit compatibility tests.
 - A rename or change in project purpose must be reflected in the umbrella README, machine-readable `project.json`, and the technical repository README in the same change set or explicitly tracked as a pending alignment task.
-- Community channels and token/community identity must not be represented as software ownership, required access, or an endorsement unless verified.
+- External community channels must not be represented as software ownership, required access, or an endorsement unless verified.
 
 ## Non-negotiable honesty checks
 
