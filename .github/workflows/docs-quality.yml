@@ -25,7 +25,10 @@ jobs:
               "| 12 | **PEPECLAUS-CORE**",
               "## Canonical identity rule",
               "Do not infer a contract address",
-              "These are release targets, not claims that the systems are already implemented.",
+              "Releases 01–06 are published.",
+    "Releases 07–12 remain targets, not claims",
+    "https://github.com/PepeClaus69/OPEN-SECURITY-LAB/releases/tag/v0.2.0",
+    "https://github.com/PepeClaus69/OPEN-OSINT/releases/tag/v0.1.0",
           ]
           missing = [item for item in required if item not in readme]
           if missing:
