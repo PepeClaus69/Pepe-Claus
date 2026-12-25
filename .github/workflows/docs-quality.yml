@@ -1,0 +1,36 @@
+name: Documentation quality
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify roadmap and identity safeguards
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          readme = Path("README.md").read_text(encoding="utf-8")
+          required = [
+              "## The holiday releases",
+              "| 12 | **PEPECLAUS-CORE**",
+              "## Canonical identity rule",
+              "Do not infer a contract address",
+              "These are release targets, not claims that the systems are already implemented.",
+          ]
+          missing = [item for item in required if item not in readme]
+          if missing:
+              raise SystemExit("README is missing required roadmap/identity safeguards: " + ", ".join(missing))
+          if "PEPECLAUS-CONSTRUCTION-ROOM" in readme:
+              raise SystemExit("Private construction-room reference must not appear in the public hub README.")
+          print("Documentation quality checks passed.")
+          PY
