@@ -26,14 +26,19 @@ jobs:
               "## Canonical identity rule",
               "Do not infer a contract address",
               "Releases 01–06 are published.",
-    "Releases 07–12 remain targets, not claims",
-    "https://github.com/PepeClaus69/OPEN-SECURITY-LAB/releases/tag/v0.2.0",
-    "https://github.com/PepeClaus69/OPEN-OSINT/releases/tag/v0.1.0",
+              "Releases 07–12 remain targets, not claims",
+              "https://github.com/PepeClaus69/OPEN-SECURITY-LAB/releases/tag/v0.2.0",
+              "https://github.com/PepeClaus69/OPEN-OSINT/releases/tag/v0.1.0",
           ]
           missing = [item for item in required if item not in readme]
           if missing:
-              raise SystemExit("README is missing required roadmap/identity safeguards: " + ", ".join(missing))
+              raise SystemExit(
+                  "README is missing required roadmap/identity safeguards: "
+                  + ", ".join(missing)
+              )
           if "PEPECLAUS-CONSTRUCTION-ROOM" in readme:
-              raise SystemExit("Private construction-room reference must not appear in the public hub README.")
+              raise SystemExit(
+                  "Private construction-room reference must not appear in the public hub README."
+              )
           print("Documentation quality checks passed.")
           PY
