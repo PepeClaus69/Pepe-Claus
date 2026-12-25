@@ -104,3 +104,7 @@ The CRT trading graphic above is illustrative and explicitly simulated; it is no
 **PEPECLAUS — THE GIFT THAT KEEPS BUILDING.**
 
 </div>
+
+## Canonical identity rule
+
+Use only project-maintained, authoritative sources to verify the token network, contract or mint address, supply, and official external channels. Similar names, tickers, reposts, or community-built social channels are not proof of ownership or affiliation. Any identity field marked as awaiting creator confirmation remains unverified until confirmed by the project maintainer. Do not infer a contract address, official website, or official social account from search results or naming similarity.
