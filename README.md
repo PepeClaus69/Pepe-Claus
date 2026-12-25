@@ -41,8 +41,8 @@ This repository is the public front door for a growing series of independent tec
 | 02 | **OPEN-SWARM** | Peer-to-peer coordination between independently operated nodes. |
 | 03 | **MODEL-LAB** | Original model architecture and training research with reproducible evaluations. |
 | 04 | **ADVERSARY-ATLAS** | A maintained, evidence-based registry of security tools, frameworks, capabilities, risks, and defensive uses. |
-| 05 | **OPEN-SECURITY-LAB** | Reproducible AI security evaluations and authorized model endpoint checks. |
-| 06 | **OPEN-OSINT** | Evidence intake, source provenance, and verifiable research workflows. |
+| 05 | [OPEN-SECURITY-LAB](https://github.com/PepeClaus69/OPEN-SECURITY-LAB) · [v0.2.0 release](https://github.com/PepeClaus69/OPEN-SECURITY-LAB/releases/tag/v0.2.0) | Reproducible AI security evaluations and authorized model endpoint checks. |
+| 06 | [OPEN-OSINT](https://github.com/PepeClaus69/OPEN-OSINT) · [v0.1.0 release](https://github.com/PepeClaus69/OPEN-OSINT/releases/tag/v0.1.0) | Evidence intake, source provenance, and verifiable research workflows. |
 | 07 | **AGENT-VAULT** | Portable, inspectable skills and reusable agent workflows. |
 | 08 | **REPRODUCE** | Independent reproduction and verification of published results. |
 | 09 | **LOCAL-FIRST** | Portable local inference and developer infrastructure. |
@@ -50,7 +50,7 @@ This repository is the public front door for a growing series of independent tec
 | 11 | **OPEN-BENCH** | Public benchmarks and transparent comparative evaluations. |
 | 12 | **PEPECLAUS-CORE** | Shared standards and interoperability across the release family. |
 
-These are release targets, not claims that the systems are already implemented. A project is announced as released only when its repository contains working artifacts, tests or reproducible evaluations, documentation, and known limitations.
+Releases 01–06 are published. Releases 07–12 remain targets, not claims that those systems are already implemented. A project is announced as released only when its repository contains working artifacts, tests or reproducible evaluations, documentation, and known limitations.
 
 **First technical release: CLAUS-0.** The goal is a useful local tool from its first public version—not a hosted demo, mockup, or dependency on a future swarm.
 
