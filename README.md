@@ -61,7 +61,7 @@ Releases 01–06 are published. Releases 07–12 remain targets, not claims that
 5. **Reproducible by design.** Publish setup instructions, dependencies, tests, evaluation data where licensing permits, and verification steps.
 6. **Evidence over claims.** Attribute sources, disclose uncertainty, publish limitations, and welcome independent challenge.
 7. **Security is foundational.** Explicit permissions, least privilege, sandboxing, responsible disclosure, and operator control are design requirements.
-8. **Merit over money.** Contributions are reviewed for quality, safety, and reproducibility—not token ownership, payment, or social reach.
+8. **Merit over money.** Contributions are reviewed for quality, safety, and reproducibility—not personal status or social reach.
 9. **Forks are a feature.** No contributor machine or independent copy should depend on a central operator's permission to continue.
 10. **Give it forward.** The work should make it easier for the next person to build and share something better.
 
