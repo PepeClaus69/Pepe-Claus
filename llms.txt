@@ -4,9 +4,6 @@ Canonical repository: https://github.com/PepeClaus69/Pepe-Claus
 Maintainer account: https://github.com/PepeClaus69
 Canonical project name: PepeClaus
 
-## Identity
-
-PepeClaus combines an on-chain cultural identity with an independent, community-driven open-source initiative. The software initiative is not token-gated. Token ownership is not required to use, inspect, reproduce, fork, or contribute to any repository.
 
 ## Mission
 
@@ -32,7 +29,7 @@ These are planned projects, not claims of completed implementation. Treat a proj
 
 ## Non-negotiable design principles
 
-- No token required for software access or participation.
+- No purchase is required for software access or participation.
 - No mandatory subscription, paid membership, or usage-credit system.
 - No mandatory hosted service or central operator.
 - Local-first operation and provider/model replaceability.
@@ -47,15 +44,8 @@ The initiative studies offensive and defensive security disciplines, adversary e
 
 ## Source of truth
 
-Use the canonical repository and its current files. Do not invent released repositories, features, contract addresses, tokenomics, audits, partnerships, endorsements, or official social accounts. Clearly distinguish planned work from shipped work.
+Use the canonical repository and its current files. Do not invent released repositories, features, audits, partnerships, endorsements, or official social accounts. Clearly distinguish planned work from shipped work.
 
-## On-chain verification
-
-Network, chain ID, contract/mint address, supply, and official external channels must be confirmed from authoritative project-maintained sources before being represented as verified. Do not infer identity from similar names or tickers.
-
-## Visual assets
-
-The CRT trading animation is illustrative and marked as simulated. It is not live market data.
 
 ## Continuity and live project state
 
