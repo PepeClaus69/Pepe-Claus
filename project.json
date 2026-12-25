@@ -1,13 +1,17 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "PepeClaus",
-  "alternateNames": ["PepeClause"],
-  "projectType": ["open-source initiative", "cryptocurrency cultural project"],
+  "alternateNames": [
+    "PepeClause"
+  ],
+  "projectType": [
+    "open-source technology initiative"
+  ],
   "maintainer": {
     "github": "PepeClaus69",
     "repository": "https://github.com/PepeClaus69/Pepe-Claus"
   },
-  "description": "A community-driven open-source initiative publishing independently operable technology across open intelligence, distributed AI, original model research, security, OSINT, verification, and developer infrastructure, alongside a separate on-chain cultural identity.",
+  "description": "An independent open-source initiative publishing independently operable technology across open intelligence, distributed AI, original model research, security, OSINT, verification, and developer infrastructure.",
   "mission": "Give useful technology away: publish work that people can independently run, inspect, reproduce, fork, and improve.",
   "principles": {
     "tokenRequiredForSoftware": false,
@@ -16,37 +20,75 @@
     "mandatoryPaidModelProvider": false,
     "localFirst": true,
     "reproducibilityRequired": true,
-    "securityAndAuthorizationRequired": true
+    "securityAndAuthorizationRequired": true,
+    "noPurchaseRequired": true
   },
   "releaseProgram": {
     "status": "planned",
     "firstTechnicalRelease": "CLAUS-0",
     "projects": [
-      {"number": 1, "name": "CLAUS-0", "purpose": "Local-first persistent intelligence, evidence provenance, retrieval, and independent review."},
-      {"number": 2, "name": "OPEN-SWARM", "purpose": "Peer-to-peer coordination between independently operated nodes."},
-      {"number": 3, "name": "MODEL-LAB", "purpose": "Original model architecture, training research, and reproducible evaluation."},
-      {"number": 4, "name": "ADVERSARY-ATLAS", "purpose": "Evidence-based registry of security tools, frameworks, capabilities, risks, and defensive uses."},
-      {"number": 5, "name": "OPEN-SECURITY-LAB", "purpose": "Reproducible AI security evaluations and authorized adversarial testing."},
-      {"number": 6, "name": "OPEN-OSINT", "purpose": "Public-source discovery, provenance, and verifiable research workflows."},
-      {"number": 7, "name": "AGENT-VAULT", "purpose": "Portable, inspectable agent skills and reusable workflows."},
-      {"number": 8, "name": "REPRODUCE", "purpose": "Independent reproduction and verification of published results."},
-      {"number": 9, "name": "LOCAL-FIRST", "purpose": "Portable local inference and developer infrastructure."},
-      {"number": 10, "name": "SWARM-TRUST", "purpose": "Node identity, permissions, trust, and safety boundaries."},
-      {"number": 11, "name": "OPEN-BENCH", "purpose": "Public benchmarks and transparent comparative evaluations."},
-      {"number": 12, "name": "PEPECLAUS-CORE", "purpose": "Shared standards and interoperability across the release family."}
+      {
+        "number": 1,
+        "name": "CLAUS-0",
+        "purpose": "Local-first persistent intelligence, evidence provenance, retrieval, and independent review."
+      },
+      {
+        "number": 2,
+        "name": "OPEN-SWARM",
+        "purpose": "Peer-to-peer coordination between independently operated nodes."
+      },
+      {
+        "number": 3,
+        "name": "MODEL-LAB",
+        "purpose": "Original model architecture, training research, and reproducible evaluation."
+      },
+      {
+        "number": 4,
+        "name": "ADVERSARY-ATLAS",
+        "purpose": "Evidence-based registry of security tools, frameworks, capabilities, risks, and defensive uses."
+      },
+      {
+        "number": 5,
+        "name": "OPEN-SECURITY-LAB",
+        "purpose": "Reproducible AI security evaluations and authorized adversarial testing."
+      },
+      {
+        "number": 6,
+        "name": "OPEN-OSINT",
+        "purpose": "Public-source discovery, provenance, and verifiable research workflows."
+      },
+      {
+        "number": 7,
+        "name": "AGENT-VAULT",
+        "purpose": "Portable, inspectable agent skills and reusable workflows."
+      },
+      {
+        "number": 8,
+        "name": "REPRODUCE",
+        "purpose": "Independent reproduction and verification of published results."
+      },
+      {
+        "number": 9,
+        "name": "LOCAL-FIRST",
+        "purpose": "Portable local inference and developer infrastructure."
+      },
+      {
+        "number": 10,
+        "name": "SWARM-TRUST",
+        "purpose": "Node identity, permissions, trust, and safety boundaries."
+      },
+      {
+        "number": 11,
+        "name": "OPEN-BENCH",
+        "purpose": "Public benchmarks and transparent comparative evaluations."
+      },
+      {
+        "number": 12,
+        "name": "PEPECLAUS-CORE",
+        "purpose": "Shared standards and interoperability across the release family."
+      }
     ]
   },
-  "blockchain": null,
-  "chainId": null,
-  "contractAddress": null,
-  "tokenSymbol": null,
-  "officialWebsite": null,
-  "officialSocials": {
-    "x": null,
-    "telegram": null,
-    "discord": null
-  },
-  "verificationStatus": "awaiting-creator-confirmation",
   "canonicalDocumentation": "https://github.com/PepeClaus69/Pepe-Claus",
   "aiReference": "https://github.com/PepeClaus69/Pepe-Claus/blob/main/llms.txt"
 }
