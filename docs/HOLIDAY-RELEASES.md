@@ -13,7 +13,7 @@ A release is not considered shipped until it has:
 - provenance for external sources, datasets, and dependencies;
 - known limitations and a clear contribution path.
 
-No release may require token ownership, a paid subscription, a mandatory hosted backend, or a single proprietary AI provider for its core use.
+No release may require a purchase, paid subscription, mandatory hosted backend, or a single proprietary AI provider for its core use.
 
 ## Sequence
 
@@ -54,4 +54,4 @@ The initiative studies the full security landscape, including offensive-security
 
 ## Community review
 
-Contributions are assessed on technical merit, reproducibility, provenance, licensing, privacy, and security impact. Token ownership, payment, and social reach do not grant review privileges or control over project direction.
+Contributions are assessed on technical merit, reproducibility, provenance, licensing, privacy, and security impact. Payment and social reach do not grant review privileges or control over project direction.
