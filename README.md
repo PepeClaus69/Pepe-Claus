@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/pumpfun-trading.svg" alt="PepeClaus retro CRT trading illustration — simulated, not live market data" width="100%" />
-
 # PEPECLAUS
 
 ### THE GIFT THAT KEEPS BUILDING.
@@ -57,7 +55,7 @@ Releases 01–06 are published. Releases 07–12 remain targets, not claims that
 ## Non-negotiable principles
 
 1. **Useful without us.** Every release must be independently cloneable, runnable, inspectable, forkable, and usable.
-2. **No access tolls.** No token holding, subscription, or paid membership is required to use or contribute to the software.
+2. **No access tolls.** No purchase, subscription, or paid membership is required to use or contribute to the software.
 3. **No mandatory hosted service.** Local operation is the default; optional infrastructure must remain optional.
 4. **No compulsory AI vendor.** Provider adapters may exist, but core functionality must not depend on a single proprietary model API.
 5. **Reproducible by design.** Publish setup instructions, dependencies, tests, evaluation data where licensing permits, and verification steps.
@@ -75,7 +73,7 @@ No discipline is excluded from study because of a label. Research must still res
 
 ## Take part
 
-You do not need to own a PepeClaus token. You do not need permission from a central platform. You do not need to agree with every design decision.
+No purchase is required to use, inspect, reproduce, or contribute to the software. You do not need permission from a central platform or agreement with every design decision.
 
 You can:
 
@@ -87,13 +85,6 @@ You can:
 
 Contributions should be reviewable, attributable, appropriately licensed, and safe to reproduce. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
-## What PepeClaus is — and is not
-
-PepeClaus has an on-chain cultural identity. That identity is not a license, access key, investment promise, or governance shortcut for the software initiative.
-
-The open-source work is available independently of token ownership. No repository should imply guaranteed financial returns, token utility that has not been implemented, or endorsements that have not been verified.
-
-The CRT trading graphic above is illustrative and explicitly simulated; it is not a live market feed.
 
 ---
 
@@ -105,6 +96,3 @@ The CRT trading graphic above is illustrative and explicitly simulated; it is no
 
 </div>
 
-## Canonical identity rule
-
-Use only project-maintained, authoritative sources to verify the token network, contract or mint address, supply, and official external channels. Similar names, tickers, reposts, or community-built social channels are not proof of ownership or affiliation. Any identity field marked as awaiting creator confirmation remains unverified until confirmed by the project maintainer. Do not infer a contract address, official website, or official social account from search results or naming similarity.
