@@ -41,8 +41,8 @@ This repository is the public front door for a growing series of independent tec
 | 02 | **OPEN-SWARM** | Peer-to-peer coordination between independently operated nodes. |
 | 03 | **MODEL-LAB** | Original model architecture and training research with reproducible evaluations. |
 | 04 | **ADVERSARY-ATLAS** | A maintained, evidence-based registry of security tools, frameworks, capabilities, risks, and defensive uses. |
-| 05 | **OPEN-SECURITY-LAB** | Reproducible AI security evaluations and authorized adversarial testing. |
-| 06 | **OPEN-OSINT** | Public-source discovery, provenance, and verifiable research workflows. |
+| 05 | **OPEN-SECURITY-LAB** | Reproducible AI security evaluations and authorized model endpoint checks. |
+| 06 | **OPEN-OSINT** | Evidence intake, source provenance, and verifiable research workflows. |
 | 07 | **AGENT-VAULT** | Portable, inspectable skills and reusable agent workflows. |
 | 08 | **REPRODUCE** | Independent reproduction and verification of published results. |
 | 09 | **LOCAL-FIRST** | Portable local inference and developer infrastructure. |
