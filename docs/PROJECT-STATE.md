@@ -9,7 +9,7 @@ This ledger separates live repository evidence from roadmap intent. It is a date
 ## Initiative constraints
 
 - Public, independently cloneable and runnable open-source work.
-- No token holding, paid subscription, mandatory hosted backend, or single proprietary AI provider for core functionality.
+- No purchase, paid subscription, mandatory hosted backend, or single proprietary AI provider for core functionality.
 - Local-first operation, reproducibility, provenance, explicit security boundaries, and honest known limitations.
 - No prototype or planned capability may be represented as shipped.
 
