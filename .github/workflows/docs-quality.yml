@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify roadmap and identity safeguards
+      - name: Verify roadmap and independent project identity
         run: |
           python - <<'PY'
           from pathlib import Path
@@ -23,8 +23,8 @@ jobs:
           required = [
               "## The holiday releases",
               "| 12 | **PEPECLAUS-CORE**",
-              "## Canonical identity rule",
-              "Do not infer a contract address",
+              "## Non-negotiable principles",
+              "No purchase is required to use, inspect, reproduce, or contribute to the software.",
               "Releases 01–06 are published.",
               "Releases 07–12 remain targets, not claims",
               "https://github.com/PepeClaus69/OPEN-SECURITY-LAB/releases/tag/v0.2.0",
@@ -33,12 +33,39 @@ jobs:
           missing = [item for item in required if item not in readme]
           if missing:
               raise SystemExit(
-                  "README is missing required roadmap/identity safeguards: "
+                  "README is missing required roadmap/project-scope content: "
                   + ", ".join(missing)
               )
           if "PEPECLAUS-CONSTRUCTION-ROOM" in readme:
               raise SystemExit(
                   "Private construction-room reference must not appear in the public hub README."
               )
+
+          public_docs = [
+              "README.md",
+              "llms.txt",
+              "project.json",
+              "docs/HOLIDAY-RELEASES.md",
+              "docs/PROJECT-STATE.md",
+              "docs/VERIFICATION.md",
+              "docs/CONTINUITY-PROTOCOL.md",
+          ]
+          blocked = [
+              "pump.fun",
+              "pumpfun",
+              "b5nn61c8g5smnl1cqnhkbyjcb d7pr1vgob1vivcpump".replace(" ", ""),
+              "t.me/",
+              "telegram",
+              "on-chain cultural identity",
+              "cryptocurrency cultural project",
+          ]
+          for name in public_docs:
+              text = Path(name).read_text(encoding="utf-8").lower()
+              found = [term for term in blocked if term in text]
+              if found:
+                  raise SystemExit(f"{name} contains retired external identity references: {found}")
+
+          if Path("assets/pumpfun-trading.svg").exists():
+              raise SystemExit("Retired token-trading artwork must not remain in the public hub.")
           print("Documentation quality checks passed.")
           PY
