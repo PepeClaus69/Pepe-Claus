@@ -52,3 +52,14 @@ Use the canonical repository and its current files. Do not invent released repos
 Before continuing work across sessions, read [docs/CONTINUITY-PROTOCOL.md](docs/CONTINUITY-PROTOCOL.md) and [docs/PROJECT-STATE.md](docs/PROJECT-STATE.md). The protocol defines the source-of-truth hierarchy, status vocabulary, verification discipline, and session handoff format. The state ledger is a dated snapshot and must be rechecked against live GitHub before use.
 
 Treat GitHub commits, published release tags/assets, and successful workflow runs tied to an exact commit as stronger evidence than conversational memory. Never claim a feature, release, test, platform, or production-readiness state based only on a prior assistant message. Distinguish planned, implemented, verified, released, and production-ready work.
+
+
+# PepeClaus historical project reference
+
+Status: historical archive / cold-storage source project. The PepeClaus identity was a secondary holiday-alt / holiday-gauntlet campaign identity and is retired as the active creator identity. Primary creator account: https://github.com/HuffmanMainNode
+
+The original 13-entry roadmap was not fully completed as planned. The umbrella README records releases 01–06 as published and entries 07–12 as targets; AGENT-VAULT exists separately, but does not make the complete roadmap fulfilled. Verify each repository and release directly.
+
+Current independent movement: https://github.com/HuffmanMainNode/GateSmashers. It is not a blanket code successor to this umbrella or its child repositories. No direct code successor is designated here.
+
+The fork and closeout proposal do not transfer, archive, rename, or redirect the original source repository. Original source: https://github.com/PepeClaus69/Pepe-Claus
