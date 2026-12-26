@@ -1,3 +1,5 @@
+> **Historical project:** PepeClaus is no longer the active creator identity. The original roadmap was not fully published. This repository and its history are preserved; ongoing work continues under [HuffmanMainNode](https://github.com/HuffmanMainNode). See [PROJECT-TRANSITION.md](PROJECT-TRANSITION.md).
+
 <div align="center">
 
 # PEPECLAUS
