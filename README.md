@@ -96,3 +96,14 @@ Contributions should be reviewable, attributable, appropriately licensed, and sa
 
 </div>
 
+
+
+---
+
+## Historical account closeout
+
+**Status:** This repository is preserved as a historical source project. The PepeClaus identity was a secondary holiday-alt / holiday-gauntlet campaign identity and is retired as the active creator identity. The creator's primary public identity is [HuffmanMainNode](https://github.com/HuffmanMainNode). This fork is part of a documentation-only transition proposal; it is not a declaration that this repository has been transferred, renamed, archived, or placed under ongoing maintenance.
+
+The original 13-entry program was not fully completed as planned. The umbrella README records six numbered technical releases as published and entries 07–12 as targets; AGENT-VAULT also exists as a separate repository, but that does not make the original roadmap complete. This repository is retained as a historical project front door, not an actively maintained umbrella.
+
+The original PepeClaus roadmap was not fully published as planned. The current independent movement is [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers); it is not represented as a direct code successor to this repository. No direct successor is designated for this repository by this notice. The original source repository remains at its existing URL unless its owner separately approves a transfer or rename. This README does not create a Git transport redirect.
